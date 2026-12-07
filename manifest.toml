@@ -1,0 +1,7 @@
+id = "rtx3090_led"
+type = "device"
+version = "0.1.1"
+description = "RGB da MSI RTX 3090 Suprim X (controlador MSI em i2c 0x68): cor, efeito e brilho por Mode."
+address = "/run/coolercontrol-plugin-rtx3090_led.sock"
+executable = "run.sh"
+privileged = true
