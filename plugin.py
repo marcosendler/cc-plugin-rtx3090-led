@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Marcos Endler <marcos@endler.com.br> - https://endler.com.br
 """CoolerControl device service plugin: RGB of an MSI GeForce RTX 3090 Suprim X (1462:3882).
 
 MSI "v1" GPU RGB controller at I2C address 0x68 on the NVIDIA "adapter 1" bus (as in OpenRGB):
